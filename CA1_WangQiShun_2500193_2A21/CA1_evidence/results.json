@@ -1,0 +1,220 @@
+{
+  "baseline": {
+    "positions": true,
+    "steps": 160,
+    "completed_updates": 160,
+    "seed": 1193,
+    "batch_seed": 1194,
+    "heads": 4,
+    "ff_hidden": 128,
+    "config": {
+      "vocab_size": 30,
+      "width": 32,
+      "heads": 4,
+      "context": 24,
+      "use_positions": true,
+      "ff_hidden": 128
+    },
+    "attention_class": "SeparateAttention",
+    "parameter_count": 14718,
+    "optimiser": "AdamW",
+    "learning_rate": 0.003,
+    "weight_decay": 0.01,
+    "batch_size": 32,
+    "gradient_clip": 1.0,
+    "initial_state_sha256": "8b98078455586c8d82add87ecc0e7e5b528b094d4d580cca12ac38c033f02498",
+    "batch_sequence_sha256": "08bb7f5630651edcf1395f14990a2e961a9f7405fe0a8a7540bcd4e207b1e074",
+    "initial_validation": {
+      "loss": 3.619074880340953,
+      "accuracy": 0.020061728395061727,
+      "correct": 208,
+      "targets": 10368
+    },
+    "train": {
+      "loss": 0.22254255647176507,
+      "accuracy": 0.9142011834319527,
+      "correct": 11124,
+      "targets": 12168
+    },
+    "validation": {
+      "loss": 3.065472967830705,
+      "accuracy": 0.4281442901234568,
+      "correct": 4439,
+      "targets": 10368
+    },
+    "history": [
+      {
+        "step": 0,
+        "batch_loss": 3.5455010067389874,
+        "val_loss": 3.619074880340953
+      },
+      {
+        "step": 40,
+        "batch_loss": 1.3174339532852173,
+        "val_loss": 2.5288891497953436
+      },
+      {
+        "step": 80,
+        "batch_loss": 0.5676708817481995,
+        "val_loss": 2.5644074192753545
+      },
+      {
+        "step": 120,
+        "batch_loss": 0.3180330693721771,
+        "val_loss": 2.774920286955657
+      },
+      {
+        "step": 160,
+        "batch_loss": 0.23408548533916473,
+        "val_loss": 3.065472967830705
+      }
+    ],
+    "parameter_max_abs_changes": {
+      "embedding.weight": 0.3613405227661133,
+      "block.ln1.weight": 0.31057286262512207,
+      "block.ln1.bias": 0.10498913377523422,
+      "block.ln2.weight": 0.272413969039917,
+      "block.ln2.bias": 0.06937422603368759,
+      "block.attn.proj.weight": 0.3080028295516968,
+      "block.attn.proj.bias": 0.10260148346424103,
+      "block.attn.q_proj.weight": 0.3580389618873596,
+      "block.attn.q_proj.bias": 0.24399392306804657,
+      "block.attn.k_proj.weight": 0.36792272329330444,
+      "block.attn.k_proj.bias": 0.005132224410772324,
+      "block.attn.v_proj.weight": 0.31251758337020874,
+      "block.attn.v_proj.bias": 0.08670064806938171,
+      "block.ff.0.weight": 0.3624923825263977,
+      "block.ff.0.bias": 0.10696351528167725,
+      "block.ff.2.weight": 0.37311452627182007,
+      "block.ff.2.bias": 0.0555301234126091,
+      "norm.weight": 0.3825521469116211,
+      "norm.bias": 0.24860554933547974,
+      "output.weight": 0.36588212847709656,
+      "output.bias": 0.18835581839084625
+    },
+    "pe_unchanged": true,
+    "generation": {
+      "prompt": "the delta lab ",
+      "new_chars": 40,
+      "decoding": "greedy",
+      "before": "the delta lab o\nhpmho\nhpr\nhpr\nhpr\nhpr\nhpr\nhpr\nhpr\nhpr\n",
+      "after": "the delta lab opens at one.\ne.\nnenenenenenenenen,en, t"
+    },
+    "seconds": 1.681342100026086
+  },
+  "variant": {
+    "positions": true,
+    "steps": 160,
+    "completed_updates": 160,
+    "seed": 1193,
+    "batch_seed": 1194,
+    "heads": 4,
+    "ff_hidden": 64,
+    "config": {
+      "vocab_size": 30,
+      "width": 32,
+      "heads": 4,
+      "context": 24,
+      "use_positions": true,
+      "ff_hidden": 64
+    },
+    "attention_class": "SeparateAttention",
+    "parameter_count": 10558,
+    "optimiser": "AdamW",
+    "learning_rate": 0.003,
+    "weight_decay": 0.01,
+    "batch_size": 32,
+    "gradient_clip": 1.0,
+    "initial_state_sha256": "56affd5d25ca5f53f060545d264067231b1be077214c59a7927fc5731605cabc",
+    "batch_sequence_sha256": "08bb7f5630651edcf1395f14990a2e961a9f7405fe0a8a7540bcd4e207b1e074",
+    "initial_validation": {
+      "loss": 3.678442401650511,
+      "accuracy": 0.038676697530864196,
+      "correct": 401,
+      "targets": 10368
+    },
+    "train": {
+      "loss": 0.26988241783809225,
+      "accuracy": 0.9017915844838922,
+      "correct": 10973,
+      "targets": 12168
+    },
+    "validation": {
+      "loss": 3.362047878312476,
+      "accuracy": 0.3939043209876543,
+      "correct": 4084,
+      "targets": 10368
+    },
+    "history": [
+      {
+        "step": 0,
+        "batch_loss": 3.684828417776134,
+        "val_loss": 3.678442401650511
+      },
+      {
+        "step": 40,
+        "batch_loss": 1.3858307600021362,
+        "val_loss": 2.617238927770544
+      },
+      {
+        "step": 80,
+        "batch_loss": 0.6545758843421936,
+        "val_loss": 2.823924877025463
+      },
+      {
+        "step": 120,
+        "batch_loss": 0.3831280767917633,
+        "val_loss": 3.170570844485436
+      },
+      {
+        "step": 160,
+        "batch_loss": 0.2774425148963928,
+        "val_loss": 3.362047878312476
+      }
+    ],
+    "parameter_max_abs_changes": {
+      "embedding.weight": 0.36193370819091797,
+      "block.ln1.weight": 0.3365519046783447,
+      "block.ln1.bias": 0.1731637418270111,
+      "block.ln2.weight": 0.29607725143432617,
+      "block.ln2.bias": 0.09537781029939651,
+      "block.attn.proj.weight": 0.3198704123497009,
+      "block.attn.proj.bias": 0.07466632127761841,
+      "block.attn.q_proj.weight": 0.3897927403450012,
+      "block.attn.q_proj.bias": 0.24926771223545074,
+      "block.attn.k_proj.weight": 0.442057341337204,
+      "block.attn.k_proj.bias": 0.006460174918174744,
+      "block.attn.v_proj.weight": 0.3678584694862366,
+      "block.attn.v_proj.bias": 0.07059536874294281,
+      "block.ff.0.weight": 0.3723301589488983,
+      "block.ff.0.bias": 0.12239355593919754,
+      "block.ff.2.weight": 0.3358854353427887,
+      "block.ff.2.bias": 0.0980067253112793,
+      "norm.weight": 0.35539567470550537,
+      "norm.bias": 0.2638501524925232,
+      "output.weight": 0.3765667676925659,
+      "output.bias": 0.20747755467891693
+    },
+    "pe_unchanged": true,
+    "generation": {
+      "prompt": "the delta lab ",
+      "new_chars": 40,
+      "decoding": "greedy",
+      "before": "the delta lab ivo.hmtxurjkg.mjkg.mjkg.mjkg.mjmjmjmjmjm",
+      "after": "the delta lab opens at onin.\ne.\ne.\neis o openige.\nenin"
+    },
+    "seconds": 1.7738810000009835
+  },
+  "versions": {
+    "python": "3.13.5",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.4.4",
+    "matplotlib": "3.10.0"
+  },
+  "causal_check": {
+    "unmasked_change": 0.12253469228744507,
+    "repaired_change": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  }
+}
